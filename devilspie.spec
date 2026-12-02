@@ -1,7 +1,7 @@
 Summary:	A window matching tool
 Name:		devilspie
 Version:	0.23
-Release:	2
+Release:	3
 License:	GPLv2+
 Group:		Graphical desktop/GNOME
 Url:		https://www.burtonini.com/
